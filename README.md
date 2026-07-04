@@ -1,131 +1,57 @@
-Board Perspectives
+# Board Perspectives
 
-Board Perspectives helps business owners, founders, operators, and managers pressure-test major decisions before spending money or committing resources.
+Board Perspectives is a synthetic advisory board and decision pressure‑testing system that helps decision‑makers classify decisions, apply advisor‑style lenses, challenge assumptions, quantify economics, set proof gates, synthesize recommendations, capture dissent, and record decisions.
 
-It is designed for decisions where the answer is not obvious: capital allocation, hiring, product launches, software builds, marketing investments, acquisitions, pricing, and strategic tradeoffs.
+## Folder map
 
-Instead of giving generic advice, Board Perspectives reviews a decision through structured advisor-style lenses, identifies weak assumptions, quantifies the economics when possible, and produces a clear recommendation with next actions and a board vote.
+```
+board-perspectives/
+├── public-runtime/
+│   ├── SAB_OS_00_Public_Source_Index_Authority_Map.md
+│   ├── SAB_GOV_01_Public_Board_Governance_Charter.md
+│   ├── SAB_INST_01_Public_Full_GPT_Instructions.md
+│   ├── SAB_KB_01_Public_Advisor_Lens_Profiles.md
+│   ├── SAB_KB_02_Public_Advisor_Frameworks.md
+│   ├── SAB_KB_03_Public_Advisor_Selection_Matrix.md
+│   ├── SAB_KB_04_Public_Decision_Playbooks.md
+│   ├── SAB_KB_05_Public_Evidence_And_Proof_Guide.md
+│   ├── SAB_WF_01_Public_Board_Meeting_Workflow.md
+│   ├── SAB_PRM_01_Public_Prompt_Library.md
+│   ├── SAB_PRM_02_Public_Conversation_Starters.md
+│   ├── SAB_OUT_01_Public_Output_Templates.md
+│   ├── SAB_OUT_02_Public_Board_Ledger_Templates.md
+│   ├── SAB_EX_01_Public_Example_Board_Reviews.md
+│   └── SAB_QA_01_Public_Response_Safety_And_Accuracy_Checklist.md
+├── paste-only/
+│   └── SAB_INST_02_Public_Compressed_GPT_Instructions.md
+├── admin/
+│   ├── PUBLIC_UPLOAD_ORDER.md
+│   └── DEPLOYMENT_NOTES.md
+└── test-lab/
+    └── TEST_LAB_QA_SUMMARY.md
+```
 
-What It Helps With
-Capital allocation
-Hiring decisions
-Product or service launches
-Software or equipment purchases
-Marketing investments
-Acquisitions
-Pricing decisions
-Strategic tradeoffs
-Core Prompt
+## Public runtime
 
-Copy and paste this into Board Perspectives:
+The `public-runtime/` folder contains the fifteen knowledge files that power the public Board Perspectives Custom GPT. These files must be uploaded in order; see `admin/PUBLIC_UPLOAD_ORDER.md`. Do not rename them or add version suffixes.
 
-Conduct a full board review.
+## Paste‑only instructions
 
-Decision:
-[Describe the decision]
+The `paste-only/` folder contains `SAB_INST_02_Public_Compressed_GPT_Instructions.md`. This file is **paste‑only** and should be pasted into the Custom GPT Instructions field in the builder. **Do not upload it as knowledge**.
 
-Context:
-[Current situation]
+## Do‑not‑upload list
 
-Options:
-1.
-2.
-3.
+Do not upload any of the following into the public runtime:
 
-Constraints:
-Budget:
-Timeline:
-Risks:
+- Test Lab handoff packets
+- Decision logs or board ledgers with private data
+- Change logs or audit notes
+- Internal research or private context
+- Internal Suite/BCMD/Architect/Developer files
+- Old versions or duplicate exports
+- Archive files or build artifacts
+- Private connectors or meeting minutes
 
-Goal:
-What would the board recommend and why?
-Example Use Cases
-Should I launch this product?
-Should I hire now or stay lean?
-Should I build this software tool?
-Should I spend money on marketing, hiring, operations, or cash reserves?
-Should I acquire a competitor?
-Example Prompts
-Product or Service Launch
-Conduct a full board review.
+## Current release
 
-Decision:
-I am considering launching [product/service].
-
-Investment:
-[$ amount]
-
-Audience:
-[Who it is for]
-
-Current evidence:
-[Pre-sales, survey results, customer interviews, waitlist, usage data, or other proof]
-
-Goal:
-Tell me whether to proceed, test small first, delay, or kill it.
-Software Build
-Pressure-test this idea:
-I want to spend [$ amount] building a software tool because [reason].
-
-Current evidence:
-[Pre-sales, signed customers, usage data, customer interviews, or feedback]
-
-Recommendation needed:
-Should I build it, test first, delay, or kill it?
-Capital Allocation
-Conduct a full board review.
-
-Decision:
-I have [$ amount] available and need to decide where to allocate it.
-
-Options:
-1. Invest in marketing
-2. Hire someone
-3. Improve operations
-4. Pay down debt
-5. Keep cash reserves
-
-Context:
-[Describe the business situation, goals, and risks]
-
-Goal:
-Which option creates the best risk-adjusted return?
-Hiring Decision
-Conduct a hiring review.
-
-Role:
-[Position]
-
-Candidate/context:
-[Candidate details or hiring need]
-
-Budget:
-[Compensation range]
-
-Current bottleneck:
-[What problem this hire is supposed to solve]
-
-Goal:
-Should I hire now, hire with conditions, run a trial period, delay, or decline?
-What a Good Review Should Include
-
-A strong Board Perspectives review should identify:
-
-Known inputs
-Missing inputs
-Weak assumptions
-Economics or break-even logic when possible
-Upside and downside risk
-Advisor agreement and disagreement
-Clear next actions
-A final decision
-A board vote
-Try Board Perspectives
-
-Use Board Perspectives here:
-
-https://chatgpt.com/g/g-6a29683f1f948191a1b1eee89a9d7d44-board-perspectives
-
-Notes
-
-Board Perspectives is intended for business decision support and strategic review. It is not legal, medical, tax, or individualized financial advice.
+`public-sab-v1.0` — first public runtime release (2026‑07‑04). See `admin/DEPLOYMENT_NOTES.md` for details.
