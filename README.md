@@ -51,6 +51,11 @@ Do not upload any of the following into the public runtime:
 - Old versions or duplicate exports
 - Archive files or build artifacts
 - Private connectors or meeting minutes
+## Wiki / Deployment Guide
+
+See the public GPT deployment guide here:
+
+[Board Perspectives Public GPT Deployment Guide](https://github.com/jasonsbellew/board-perspectives/wiki/Board-Perspectives-Public-GPT-Deployment-Guide)
 
 ## Current release
 
