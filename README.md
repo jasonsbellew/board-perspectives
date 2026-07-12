@@ -1,62 +1,54 @@
 # Board Perspectives
 
-Board Perspectives is a synthetic advisory board and decision pressure‑testing system that helps decision‑makers classify decisions, apply advisor‑style lenses, challenge assumptions, quantify economics, set proof gates, synthesize recommendations, capture dissent, and record decisions.
+**Status:** Public  
+**Website:** [Service Business Command](https://servicebusinesscommand.com/gpts/board-perspectives?utm_source=github&utm_medium=repository&utm_campaign=public_beta&utm_content=board_perspectives_readme)
 
-## Folder map
+Board Perspectives is a synthetic advisory board and decision pressure-testing system. It helps business owners and decision-makers classify decisions, challenge assumptions, quantify economics, set proof gates, capture dissent, and produce a structured recommendation before committing money, time, or team capacity.
 
-```
-board-perspectives/
-├── public-runtime/
-│   ├── SAB_OS_00_Public_Source_Index_Authority_Map.md
-│   ├── SAB_GOV_01_Public_Board_Governance_Charter.md
-│   ├── SAB_INST_01_Public_Full_GPT_Instructions.md
-│   ├── SAB_KB_01_Public_Advisor_Lens_Profiles.md
-│   ├── SAB_KB_02_Public_Advisor_Frameworks.md
-│   ├── SAB_KB_03_Public_Advisor_Selection_Matrix.md
-│   ├── SAB_KB_04_Public_Decision_Playbooks.md
-│   ├── SAB_KB_05_Public_Evidence_And_Proof_Guide.md
-│   ├── SAB_WF_01_Public_Board_Meeting_Workflow.md
-│   ├── SAB_PRM_01_Public_Prompt_Library.md
-│   ├── SAB_PRM_02_Public_Conversation_Starters.md
-│   ├── SAB_OUT_01_Public_Output_Templates.md
-│   ├── SAB_OUT_02_Public_Board_Ledger_Templates.md
-│   ├── SAB_EX_01_Public_Example_Board_Reviews.md
-│   └── SAB_QA_01_Public_Response_Safety_And_Accuracy_Checklist.md
-├── paste-only/
-│   └── SAB_INST_02_Public_Compressed_GPT_Instructions.md
-├── admin/
-│   ├── PUBLIC_UPLOAD_ORDER.md
-│   └── DEPLOYMENT_NOTES.md
-└── test-lab/
-    └── TEST_LAB_QA_SUMMARY.md
-```
+## Who it is for
 
-## Public runtime
+- Business owners pressure-testing strategic decisions.
+- Operators reviewing hiring, pricing, equipment, software, growth, and launch decisions.
+- Teams that need a repeatable decision record instead of an informal opinion.
+- Advisors who want a structured review without replacing professional legal, tax, financial, or technical judgment.
 
-The `public-runtime/` folder contains the fifteen knowledge files that power the public Board Perspectives Custom GPT. These files must be uploaded in order; see `admin/PUBLIC_UPLOAD_ORDER.md`. Do not rename them or add version suffixes.
+## Main capabilities
 
-## Paste‑only instructions
+- Decision classification and advisor-lens selection.
+- Assumption challenges, dissent, and counterarguments.
+- Economics review and proof-gate design.
+- Recommendation synthesis and decision-ledger templates.
+- Public-safe examples, prompts, workflows, and QA checks.
 
-The `paste-only/` folder contains `SAB_INST_02_Public_Compressed_GPT_Instructions.md`. This file is **paste‑only** and should be pasted into the Custom GPT Instructions field in the builder. **Do not upload it as knowledge**.
+## Explore the project
 
-## Do‑not‑upload list
+- Product page: [Board Perspectives](https://servicebusinesscommand.com/gpts/board-perspectives?utm_source=github&utm_medium=repository&utm_campaign=public_beta&utm_content=board_perspectives_readme)
+- Deployment guide: [Board Perspectives Public GPT Deployment Guide](https://github.com/jasonsbellew/board-perspectives/wiki/Board-Perspectives-Public-GPT-Deployment-Guide)
+- Public runtime: [public-runtime](./public-runtime)
+- Upload order: [admin/PUBLIC_UPLOAD_ORDER.md](./admin/PUBLIC_UPLOAD_ORDER.md)
 
-Do not upload any of the following into the public runtime:
+## Repository map
 
-- Test Lab handoff packets
-- Decision logs or board ledgers with private data
-- Change logs or audit notes
-- Internal research or private context
-- Internal Suite/BCMD/Architect/Developer files
-- Old versions or duplicate exports
-- Archive files or build artifacts
-- Private connectors or meeting minutes
-## Wiki / Deployment Guide
-
-See the public GPT deployment guide here:
-
-[Board Perspectives Public GPT Deployment Guide](https://github.com/jasonsbellew/board-perspectives/wiki/Board-Perspectives-Public-GPT-Deployment-Guide)
+- `public-runtime/` — public GPT knowledge files.
+- `paste-only/` — compressed Builder instructions; paste into the GPT Builder and do not upload as knowledge.
+- `admin/` — public deployment notes and upload order.
+- `test-lab/` — public QA summary.
 
 ## Current release
 
-`public-sab-v1.0` — first public runtime release (2026‑07‑04). See `admin/DEPLOYMENT_NOTES.md` for details.
+`public-sab-v1.0` — first public runtime release, published July 4, 2026.
+
+## Roadmap
+
+- Continue public behavioral QA and example expansion.
+- Improve decision playbooks and proof-gate templates.
+- Align future integrations with the broader Service Business Command roadmap.
+- Preserve a clear boundary between public runtime material and private business context.
+
+## Safety and privacy
+
+Do not add private client data, internal decision logs, credentials, private connectors, unsanitized meeting minutes, or confidential business records to the public runtime.
+
+## License
+
+No open-source license is currently included. Unless a license is added, normal copyright restrictions apply.
