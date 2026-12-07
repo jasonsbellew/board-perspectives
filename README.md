@@ -1,7 +1,10 @@
 # Board Perspectives
 
-**Status:** Public  
+**Status:** Public Custom GPT retired.
+
 **Website:** [Service Business Command](https://servicebusinesscommand.com/gpts/board-perspectives?utm_source=github&utm_medium=repository&utm_campaign=public_beta&utm_content=board_perspectives_readme)
+
+This repository preserves the former public Custom GPT materials for historical reference. The archived deployment instructions are retired and should not be used to configure or publish a GPT.
 
 Board Perspectives is a synthetic advisory board and decision pressure-testing system. It helps business owners and decision-makers classify decisions, challenge assumptions, quantify economics, set proof gates, capture dissent, and produce a structured recommendation before committing money, time, or team capacity.
 
@@ -23,27 +26,20 @@ Board Perspectives is a synthetic advisory board and decision pressure-testing s
 ## Explore the project
 
 - Product page: [Board Perspectives](https://servicebusinesscommand.com/gpts/board-perspectives?utm_source=github&utm_medium=repository&utm_campaign=public_beta&utm_content=board_perspectives_readme)
-- Deployment guide: [Board Perspectives Public GPT Deployment Guide](https://github.com/jasonsbellew/board-perspectives/wiki/Board-Perspectives-Public-GPT-Deployment-Guide)
+- Historical deployment notes: [admin/DEPLOYMENT_NOTES.md](./admin/DEPLOYMENT_NOTES.md)
 - Public runtime: [public-runtime](./public-runtime)
-- Upload order: [admin/PUBLIC_UPLOAD_ORDER.md](./admin/PUBLIC_UPLOAD_ORDER.md)
+- Historical upload order: [admin/PUBLIC_UPLOAD_ORDER.md](./admin/PUBLIC_UPLOAD_ORDER.md)
 
 ## Repository map
 
 - `public-runtime/` — public GPT knowledge files.
-- `paste-only/` — compressed Builder instructions; paste into the GPT Builder and do not upload as knowledge.
-- `admin/` — public deployment notes and upload order.
+- `paste-only/` — archived Builder instruction source.
+- `admin/` — archived deployment notes and upload order.
 - `test-lab/` — public QA summary.
 
-## Current release
+## Historical release
 
 `public-sab-v1.0` — first public runtime release, published July 4, 2026.
-
-## Roadmap
-
-- Continue public behavioral QA and example expansion.
-- Improve decision playbooks and proof-gate templates.
-- Align future integrations with the broader Service Business Command roadmap.
-- Preserve a clear boundary between public runtime material and private business context.
 
 ## Safety and privacy
 

@@ -1,6 +1,6 @@
-# Public Upload Order
+# Public Upload Order (Retired)
 
-This file lists the fifteen public runtime files for **Board Perspectives** and the correct upload order. Upload these files from the `/public-runtime/` directory to the Custom GPT builder in the exact order below. Do **not** upload files from other directories.
+The public Board Perspectives Custom GPT is retired. This list records the fifteen files in the former knowledge package and their historical order. Do not use it to configure or publish a GPT.
 
 1. `SAB_OS_00_Public_Source_Index_Authority_Map.md`
 2. `SAB_GOV_01_Public_Board_Governance_Charter.md`
@@ -18,6 +18,4 @@ This file lists the fifteen public runtime files for **Board Perspectives** and 
 14. `SAB_EX_01_Public_Example_Board_Reviews.md`
 15. `SAB_QA_01_Public_Response_Safety_And_Accuracy_Checklist.md`
 
-Upload **only** the files in `/public-runtime/`. Do **not** upload any file in `/paste-only/`, `/admin/`, `/test-lab/`, `/archive/` or other internal directories.
-
-The file `SAB_INST_02_Public_Compressed_GPT_Instructions.md` in `/paste-only/` should be pasted into the Custom GPT Instructions field and must **not** be uploaded as knowledge.
+The historical Builder instruction source was `SAB_INST_02_Public_Compressed_GPT_Instructions.md` in `/paste-only/`, separate from the knowledge package.
