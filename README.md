@@ -1,50 +1,23 @@
 # Board Perspectives
 
-**Status:** Public Custom GPT retired.
+**Product status:** Private plugin for ChatGPT and Codex  
+**This repository:** Historical decision-review examples, templates, and release records
 
-**Website:** [Service Business Command](https://servicebusinesscommand.com/gpts/board-perspectives?utm_source=github&utm_medium=repository&utm_campaign=public_beta&utm_content=board_perspectives_readme)
+[Current project overview](https://servicebusinesscommand.com/gpts/board-perspectives)
 
-This repository preserves the former public Custom GPT materials for historical reference. The archived deployment instructions are retired and should not be used to configure or publish a GPT.
+Board Perspectives helps business owners pressure-test choices about pricing, hiring, acquisitions, and other decisions that commit money or team capacity. It compares alternatives, checks the economics, surfaces dissent, and identifies what to verify before acting.
 
-Board Perspectives is a synthetic advisory board and decision pressure-testing system. It helps business owners and decision-makers classify decisions, challenge assumptions, quantify economics, set proof gates, capture dissent, and produce a structured recommendation before committing money, time, or team capacity.
+## Browse the public reference materials
 
-## Who it is for
+- [Example board reviews](public-runtime/SAB_EX_01_Public_Example_Board_Reviews.md) show how the framework handles fictional decisions and challenges assumptions.
+- [Output templates](public-runtime/SAB_OUT_01_Public_Output_Templates.md) provide formats for recording evidence, recommendations, and follow-up.
+- [Public reference files](public-runtime/) include decision playbooks, evidence guides, and decision-ledger templates.
+- [Historical deployment notes](admin/DEPLOYMENT_NOTES.md) record the July 4, 2026 public release, `public-sab-v1.0`. The former public Custom GPT and its deployment instructions have been retired.
 
-- Business owners pressure-testing strategic decisions.
-- Operators reviewing hiring, pricing, equipment, software, growth, and launch decisions.
-- Teams that need a repeatable decision record instead of an informal opinion.
-- Advisors who want a structured review without replacing professional legal, tax, financial, or technical judgment.
+## Privacy
 
-## Main capabilities
-
-- Decision classification and advisor-lens selection.
-- Assumption challenges, dissent, and counterarguments.
-- Economics review and proof-gate design.
-- Recommendation synthesis and decision-ledger templates.
-- Public-safe examples, prompts, workflows, and QA checks.
-
-## Explore the project
-
-- Product page: [Board Perspectives](https://servicebusinesscommand.com/gpts/board-perspectives?utm_source=github&utm_medium=repository&utm_campaign=public_beta&utm_content=board_perspectives_readme)
-- Historical deployment notes: [admin/DEPLOYMENT_NOTES.md](./admin/DEPLOYMENT_NOTES.md)
-- Public runtime: [public-runtime](./public-runtime)
-- Historical upload order: [admin/PUBLIC_UPLOAD_ORDER.md](./admin/PUBLIC_UPLOAD_ORDER.md)
-
-## Repository map
-
-- `public-runtime/` — public GPT knowledge files.
-- `paste-only/` — archived Builder instruction source.
-- `admin/` — archived deployment notes and upload order.
-- `test-lab/` — public QA summary.
-
-## Historical release
-
-`public-sab-v1.0` — first public runtime release, published July 4, 2026.
-
-## Safety and privacy
-
-Do not add private client data, internal decision logs, credentials, private connectors, unsanitized meeting minutes, or confidential business records to the public runtime.
+Keep client records, internal decision logs, credentials, and confidential business materials out of this public repository.
 
 ## License
 
-No open-source license is currently included. Unless a license is added, normal copyright restrictions apply.
+The materials in this repository are available under the [MIT License](LICENSE).
