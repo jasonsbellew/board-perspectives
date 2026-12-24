@@ -1,5 +1,7 @@
 # Decision Playbooks – Public
 
+> **Historical reference.** This document comes from the retired public Board Perspectives release.
+
 These public playbooks provide deeper guidance for specific decision types. Each playbook identifies when the decision type is triggered, which SAB lenses are most relevant, the required inputs and assumptions, the sections that must appear in a review, economics to evaluate, proof gates, common weak assumptions, dissent angles, recommended output shapes, default decision biases and failure modes to avoid. The playbooks complement the general instructions and should not be used to skip necessary due diligence or override missing data checks.
 
 ## Approved Board Perspectives Lens Mapping

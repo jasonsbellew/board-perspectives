@@ -1,5 +1,7 @@
 # Prompt Library – Public
 
+> **Historical reference.** The public Board Perspectives deployment is retired. The [current Board Perspectives plugin](https://servicebusinesscommand.com/gpts/board-perspectives) is private.
+
 This library provides approved prompt patterns for engaging the Board Perspectives GPT in public contexts. Use these prompts to structure questions, scenario requests and decision reviews. Do not include sensitive or proprietary information unless necessary. Always mention the decision context, desired outputs and any relevant constraints or unknowns.
 
 ## Generic Decision Review Prompts

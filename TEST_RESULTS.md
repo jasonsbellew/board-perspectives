@@ -1,11 +1,13 @@
 # Test Results
 
+> **Historical test record.** These results describe the July 2026 public release, which has been retired. The [current Board Perspectives plugin](https://servicebusinesscommand.com/gpts/board-perspectives) is private.
+
 | Field | Value |
 |---|---|
 | Project | Board Perspectives |
 | Release | board-perspectives-public-v1.0 |
-| Status | PASS — leave published |
-| Public GPT status | Published |
+| Decision at the time | PASS — leave published |
+| Public release status at the time | Published |
 | Test type | Live public GPT regression test |
 | Date | 2026-07-04 |
 | Result | PASS |

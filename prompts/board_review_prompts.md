@@ -1,6 +1,6 @@
 # Board Review Prompts
 
-Use these prompts with Board Perspectives to pressure-test business decisions before spending money or committing resources.
+These public prompt examples illustrate how the Board Perspectives framework pressure-tests business decisions before committing money or resources. The [current Board Perspectives plugin](https://servicebusinesscommand.com/gpts/board-perspectives) is private.
 
 ## Full Board Review
 

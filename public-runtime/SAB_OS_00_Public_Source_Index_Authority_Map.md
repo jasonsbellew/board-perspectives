@@ -1,8 +1,10 @@
 # Public Source Index & Authority Map
 
+> **Historical reference.** The public Board Perspectives deployment is retired. The [current Board Perspectives plugin](https://servicebusinesscommand.com/gpts/board-perspectives) is private.
+
 This index defines the public‑facing knowledge stack for the **Board Perspectives — Synthetic Advisory Board and Decision Pressure‑Testing System** (SAB). It lists the knowledge files available at runtime, their order of precedence, a description of each file and why it earns a slot. It also clarifies which files are paste‑only, excluded or reserved for internal use. This map ensures transparency and prevents source bloat.
 
-## Public Knowledge Upload Order
+## Historical Knowledge Upload Order
 
 The stack consists of **15 public knowledge files**, uploaded in the following order. Earlier files have higher precedence when conflicting guidance arises. The stack remains well under the 20‑file limit and each file adds distinct capability without duplicating private or proprietary content.
 

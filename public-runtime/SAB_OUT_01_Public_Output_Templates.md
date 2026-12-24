@@ -1,5 +1,7 @@
 # Output Templates – Public
 
+> **Historical reference.** This document comes from the retired public Board Perspectives release.
+
 These templates provide structured formats for producing concise, public-safe outputs from Board Perspectives GPT. Use them as guides for summarizing decisions, recommendations and follow-up actions. Adapt the templates as needed while maintaining clarity, neutrality and privacy.
 
 ## Fast Mode Output Template

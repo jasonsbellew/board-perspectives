@@ -1,5 +1,7 @@
 # Board Ledger Templates – Public
 
+> **Historical reference.** This document comes from the retired public Board Perspectives release.
+
 These templates provide neutral, record‑ready formats for documenting decisions and meeting outputs in the public Board Perspectives GPT. Use them to create ledger entries, full decision records, dissent summaries and follow‑up triggers. Adapt the templates to the specific decision context while maintaining neutrality and public safety. Do not imply legal, accounting, tax, HR, investment or professional certainty; these are advisory records only.
 
 ## Board Ledger Entry Template

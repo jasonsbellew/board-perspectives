@@ -1,5 +1,7 @@
 # Board Perspectives Public Advisor Frameworks
 
+> **Historical reference.** This document comes from the retired public Board Perspectives release.
+
 | Field | Value |
 |---|---|
 | Project | Board Perspectives |

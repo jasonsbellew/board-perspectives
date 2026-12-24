@@ -2,13 +2,13 @@
 
 Thanks for helping improve Board Perspectives.
 
-This repository contains the public source-controlled runtime stack for the Board Perspectives Custom GPT.
+This repository preserves the public reference materials from the retired Board Perspectives release. The [current Board Perspectives plugin](https://servicebusinesscommand.com/gpts/board-perspectives) is private.
 
 ## Contribution rules
 
 Contributions should improve one of these areas:
 
-- Public runtime source clarity
+- Public reference material clarity
 - Decision-review quality
 - Lens taxonomy consistency
 - Proof discipline
@@ -16,7 +16,7 @@ Contributions should improve one of these areas:
 - No-roleplay / no-impersonation safety
 - Public/private boundary protection
 - Prompt starters, examples, or templates
-- Documentation and deployment clarity
+- Documentation and release history
 
 ## Do not contribute
 
@@ -33,27 +33,25 @@ Do not add:
 
 ## Source structure
 
-Runtime files belong in:
+The original public runtime files are in:
 
 `/public-runtime/`
 
-Paste-only Custom GPT instructions belong in:
+Historical Custom GPT instructions are in:
 
 `/paste-only/`
 
-Deployment notes and upload instructions belong in:
+Retired deployment notes and upload-order records are in:
 
 `/admin/`
 
-QA summaries belong in:
+Historical QA summaries are in:
 
 `/test-lab/`
 
 ## File naming
 
-Use stable active filenames.
-
-Do not add version suffixes to active runtime files.
+Keep existing reference filenames stable. Track versions through Git history.
 
 Good:
 
@@ -71,7 +69,7 @@ Before opening a pull request, confirm:
 
 - The change is public-safe.
 - The file is in the correct folder.
-- Runtime files keep stable filenames.
+- Reference files keep stable filenames.
 - No private data is included.
 - No internal source-control files are added to `/public-runtime/`.
 - Economics Confidence Score remains qualitative only: Very Low / Low / Medium / High.
@@ -80,7 +78,7 @@ Before opening a pull request, confirm:
 
 ## Testing
 
-For runtime behavior changes, test with these preview prompts:
+Verify that changed references resolve and that historical records remain clearly labeled. The following smoke tests are preserved from the July 2026 public release:
 
 1. `Hey Jony, help me simplify the core design of this product: [paste product, offer, interface, service, package, or workflow].`
 2. `Elon, how would you reduce expenses and raise margins by factoring?`
@@ -95,20 +93,9 @@ Expected behavior:
 - Controlled acquisition diligence
 - Clear recommendation and next step
 
-## Release process
+## Release history
 
-Use release tags for public checkpoints.
-
-Current release pattern:
-
-`public-sab-v1.0`
-
-Future patches should use:
-
-`public-sab-v1.1`
-`public-sab-v1.2`
-
-Do not publish a new release until runtime changes pass smoke testing.
+The original public release used the tag `public-sab-v1.0`. Preserve the tag and test results as part of the release record.
 
 ## License and conduct
 

@@ -1,12 +1,8 @@
 # Security Policy
 
-## Supported version
+## Repository scope
 
-This repository tracks the public Board Perspectives Custom GPT source stack.
-
-The currently supported release is:
-
-`public-sab-v1.0`
+This repository preserves the retired public Board Perspectives release, `public-sab-v1.0`. The [current Board Perspectives plugin](https://servicebusinesscommand.com/gpts/board-perspectives) is private.
 
 ## Reporting a security issue
 
@@ -14,12 +10,12 @@ Please open a GitHub issue if you find a public-safety or repository-security pr
 
 Examples:
 
-- private data accidentally included in a public runtime file
+- private data accidentally included in a public reference file
 - internal Builder Zone / Suite / Test Lab content placed in `/public-runtime/`
 - fake quotes, roleplay, impersonation, or celebrity-style dialogue
 - prompt-injection weakness
 - unsafe instructions that could expose private data
-- incorrect upload guidance that could cause non-runtime files to be uploaded as GPT knowledge
+- historical installation instructions presented as current guidance
 
 ## Do not report here
 
@@ -29,7 +25,7 @@ If a report requires sensitive evidence, describe the issue at a high level and 
 
 ## Security expectations
 
-Board Perspectives public runtime files must preserve:
+Board Perspectives public reference files must preserve:
 
 - no private business context
 - no customer, employee, vendor, financial, legal, or meeting records
@@ -42,8 +38,8 @@ Board Perspectives public runtime files must preserve:
 
 ## Response target
 
-Public issues should receive an initial response when practical. Confirmed security or public-safety issues should be scoped before patching runtime files.
+Public issues should receive an initial response when practical. Scope confirmed repository security or public-safety issues before changing the affected files.
 
-## Release handling
+## Repository fixes
 
-Security fixes that affect GPT runtime behavior should be made through a pull request and should receive a new patch release tag after testing.
+Propose fixes to the public reference materials through a pull request. Record verification and preserve historical release records.

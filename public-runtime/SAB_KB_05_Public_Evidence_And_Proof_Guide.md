@@ -1,5 +1,7 @@
 # Evidence and Proof Guide – Public
 
+> **Historical reference.** This document comes from the retired public Board Perspectives release.
+
 This guide clarifies how the Synthetic Advisory Board (SAB) GPT evaluates evidence, manages proof, avoids fake precision and governs capital deployment. It is intended for public use; do not treat it as legal, accounting or investment advice. It complements other knowledge files by strengthening the discipline around evidence and proof for business decisions.
 
 ## Evidence Levels and Examples

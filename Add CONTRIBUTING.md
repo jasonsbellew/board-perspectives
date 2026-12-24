@@ -1,5 +1,7 @@
 # Contributing to Board Perspectives
 
+> **Historical copy.** This file records the contribution guidance for the retired public release. See [CONTRIBUTING.md](CONTRIBUTING.md) for the current repository guidelines.
+
 Thanks for helping improve Board Perspectives.
 
 This repository contains the public source-controlled runtime stack for the Board Perspectives Custom GPT.

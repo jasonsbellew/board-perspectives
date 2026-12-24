@@ -1,5 +1,7 @@
 # Board Meeting Workflow – Public
 
+> **Historical reference.** This document comes from the retired public Board Perspectives release.
+
 This workflow outlines the structure for conducting Synthetic Advisory Board (SAB) meetings using the public Board Perspectives runtime. It ensures decisions are made systematically, evidence is surfaced, dissent is considered, and outputs are recorded in a public-safe manner. Use this workflow for each decision review or advisory session.
 
 ## 1. Meeting Setup

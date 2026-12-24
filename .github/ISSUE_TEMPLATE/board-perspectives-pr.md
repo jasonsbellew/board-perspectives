@@ -1,6 +1,6 @@
 ---
 name: Board Perspectives PR
-about: Pull request checklist for public-safe Board Perspectives source changes
+about: Pull request checklist for public Board Perspectives reference materials
 title: ''
 labels: ''
 assignees: jasonsbellew
@@ -15,10 +15,10 @@ Describe what this PR changes.
 
 ## Change type
 
-- [ ] Public runtime source change
-- [ ] Paste-only instruction change
-- [ ] Admin/deployment documentation
-- [ ] Test Lab / QA documentation
+- [ ] Public reference materials
+- [ ] Historical instruction source
+- [ ] Retired deployment records
+- [ ] Historical QA records
 - [ ] README / repo documentation
 - [ ] Security / public-safety fix
 - [ ] Other
@@ -38,21 +38,21 @@ Confirm:
 - [ ] No raw research, old versions, archive files, `_PATCHED`, or `_LOCKED` files added
 - [ ] No fake quotes, roleplay prompts, catchphrases, or impersonation content added
 
-## Runtime behavior checklist
+## Reference materials checklist
 
 Confirm if applicable:
 
-- [ ] Stable active filenames preserved
-- [ ] `/public-runtime/` contains only public knowledge files
-- [ ] `/paste-only/` files are not uploaded as GPT knowledge
+- [ ] Stable reference filenames preserved
+- [ ] `/public-runtime/` contains only public reference files
+- [ ] Historical instructions and records remain clearly labeled
 - [ ] Economics Confidence Score remains qualitative only: Very Low / Low / Medium / High
 - [ ] Acquisition assumptions remain scenario placeholders only
 - [ ] Advisor names are used as functional lenses only
-- [ ] Upload order remains correct or has been updated in `/admin/PUBLIC_UPLOAD_ORDER.md`
+- [ ] The original upload-order record remains identified as historical
 
 ## Testing
 
-Run any required smoke tests:
+List the checks you ran. These smoke tests belong to the retired public release:
 
 - [ ] Jony/Ive simplification test
 - [ ] Elon/Musk cost-reduction test
@@ -61,4 +61,4 @@ Run any required smoke tests:
 
 ## Notes
 
-Add any deployment or follow-up notes.
+Add verification or follow-up notes.

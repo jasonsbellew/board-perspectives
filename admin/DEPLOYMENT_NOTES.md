@@ -1,6 +1,6 @@
 # Deployment Notes – Public SAB 15‑File Runtime Stack (Retired)
 
-The public Board Perspectives Custom GPT is retired. These notes preserve the July 2026 release record. The deployment procedure is withdrawn.
+The public Board Perspectives Custom GPT is retired. These notes preserve the July 2026 release record. The deployment procedure is withdrawn. The [current Board Perspectives plugin](https://servicebusinesscommand.com/gpts/board-perspectives) is private.
 
 **Release name**: Public SAB 15‑File Runtime Stack  
 **Date**: 2026‑07‑04  

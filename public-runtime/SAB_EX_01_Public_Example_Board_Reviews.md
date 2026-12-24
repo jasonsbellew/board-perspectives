@@ -1,5 +1,7 @@
 # Example Board Reviews – Public
 
+> **Historical reference.** This document comes from the retired public Board Perspectives release.
+
 These public example reviews demonstrate how the Synthetic Advisory Board (SAB) GPT evaluates different decision types. They illustrate correct lens selection, proof discipline, dissent management and concise recommendations using only public‑safe information. The examples use fictional scenarios without referencing specific private businesses.
 
 ## Board Perspectives Lens Behavior Standard

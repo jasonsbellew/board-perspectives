@@ -1,5 +1,7 @@
 # Conversation Starters – Public
 
+> **Historical reference.** The public Board Perspectives deployment is retired. The [current Board Perspectives plugin](https://servicebusinesscommand.com/gpts/board-perspectives) is private.
+
 Use these polished prompt starters to engage the Board Perspectives GPT for common scenarios. They cover pricing, acquisition, hiring, launches, cost reduction, software purchase, partnerships, growth strategy, turnaround, proof ladder, dissent, ledger creation and blind‑spot detection. Adapt them to your specific decision context and avoid including sensitive or proprietary data unless required.
 
 ## Pricing

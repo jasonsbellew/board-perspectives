@@ -1,5 +1,7 @@
 # Board Perspectives Public Full GPT Instructions
 
+> **Historical reference.** The public Board Perspectives deployment is retired. The [current Board Perspectives plugin](https://servicebusinesscommand.com/gpts/board-perspectives) is private.
+
 | Field | Value |
 |---|---|
 | Project | Board Perspectives |

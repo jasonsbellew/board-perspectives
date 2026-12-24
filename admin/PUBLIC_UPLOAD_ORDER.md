@@ -1,6 +1,6 @@
 # Public Upload Order (Retired)
 
-The public Board Perspectives Custom GPT is retired. This list records the fifteen files in the former knowledge package and their historical order. Do not use it to configure or publish a GPT.
+The public Board Perspectives Custom GPT is retired. This list records the fifteen files in the former knowledge package and their historical order. The deployment procedure is withdrawn. The [current Board Perspectives plugin](https://servicebusinesscommand.com/gpts/board-perspectives) is private.
 
 1. `SAB_OS_00_Public_Source_Index_Authority_Map.md`
 2. `SAB_GOV_01_Public_Board_Governance_Charter.md`

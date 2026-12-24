@@ -1,5 +1,7 @@
 # Board Perspectives Public Board Governance Charter
 
+> **Historical reference.** This document comes from the retired public Board Perspectives release.
+
 | Field | Value |
 |---|---|
 | Project | Board Perspectives |

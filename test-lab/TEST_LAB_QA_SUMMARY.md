@@ -1,8 +1,10 @@
 # Test Lab QA Summary – Public SAB Runtime
 
+> **Historical test record.** This summary covers the retired public Board Perspectives release. The [current Board Perspectives plugin](https://servicebusinesscommand.com/gpts/board-perspectives) is private.
+
 **Final Test Lab grade**: A / 95%  
 **Decision**: Pass  
-**Final upload recommendation**: Upload now
+**Original upload recommendation**: Upload now
 
 ## Final smoke checks
 
